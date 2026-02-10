@@ -1,0 +1,2 @@
+pip install playwright requests
+playwright install
